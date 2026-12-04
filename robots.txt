@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harky39.github.io/on-the-spot-car-van-bodywork/sitemap.xml
